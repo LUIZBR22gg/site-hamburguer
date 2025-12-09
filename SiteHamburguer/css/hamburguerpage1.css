@@ -1,0 +1,49 @@
+    .navbar{
+    background-color: rgb(#fcd12a);
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+    border-radius: 15px;
+    }
+
+    .textonavbar{
+
+    font-family: Impact, Arial rgb(226, 98, 13), sans-serif;
+    font-size: 32px;
+    background: linear-gradient(to bottom, #000000, #000000);
+    color: transparent;
+    text-shadow: 2px 2px 2px #000;
+    position: relative;
+    top: -120px;
+
+    }
+
+
+    .Inicio {
+  color:#e99e23;
+  font-family: 16px barlow,sans-serif;
+  position:relative;
+  top: -257px;
+  right: -1320px;
+    }
+
+    .tabelatopo {
+      position:relative;
+      top: -200px;
+      margin-top: 20px;
+      background-color: #000000;
+  }
+  
+  .palavrastopo {
+      position:relative;
+      right: -1900px;
+      top: -260px ;
+      margin-top: 10px;
+      padding: 10px 0;
+      text-align: center;
+      font-size: 20px;
+      color: #e99e23;
+      
+  }
+  
